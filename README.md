@@ -1,4 +1,4 @@
-# 데이터 기반 인공지능 (Data-Driven AI)
+# 딥러닝 비지도 학습: 생성 모델 (Data-Driven AI)
 
 
 ## 폴더 구성
